@@ -1,0 +1,9 @@
+T01 PASS | Normal input (24 practice rows) | placed=24 oversized=0 unplaced=0
+T02 PASS | Empty input | error: input is empty
+T03 PASS | Constraint violation: negative weight | error: row 2: weight must be a positive whole number, got '-5'
+T04 PASS | Missing value | error: row 2: missing value
+T05 PASS | Oversized item (51 > largest capacity 50) | placed=1 oversized=1 unplaced=0
+T06 PASS | Boundary: weight equals capacity | placed=1 oversized=0 unplaced=0
+T07 PASS | Fits a vehicle but no room left | placed=1 oversized=0 unplaced=1
+T08 PASS | Duplicate ID | error: row 3: duplicate shipment_id X1
+8/8 passed

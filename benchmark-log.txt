@@ -1,0 +1,5 @@
+n=24  median=0.002909 ms  checks=47
+n=240  median=0.042846 ms  checks=4096
+n=2400  median=0.873969 ms  checks=422812
+n=24000  median=33.734 ms  checks=42780110
+n=96000  median=469.267 ms  checks=686898848

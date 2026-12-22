@@ -1,0 +1,1 @@
+placed=24 oversized=0 unplaced=0 vehicles_used=3

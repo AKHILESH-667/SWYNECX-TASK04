@@ -1,0 +1,9 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,"Normal input (24 practice rows)","placed=24 oversized=0 unplaced=0","placed=24 oversized=0 unplaced=0",PASS,output/test-log.txt
+T02,"Empty input","error: input is empty","error: input is empty",PASS,output/test-log.txt
+T03,"Constraint violation: negative weight","error: row 2: weight must be a positive whole number, got '-5'","error: row 2: weight must be a positive whole number, got '-5'",PASS,output/test-log.txt
+T04,"Missing value","error: row 2: missing value","error: row 2: missing value",PASS,output/test-log.txt
+T05,"Oversized item (51 > largest capacity 50)","placed=1 oversized=1 unplaced=0","placed=1 oversized=1 unplaced=0",PASS,output/test-log.txt
+T06,"Boundary: weight equals capacity","placed=1 oversized=0 unplaced=0","placed=1 oversized=0 unplaced=0",PASS,output/test-log.txt
+T07,"Fits a vehicle but no room left","placed=1 oversized=0 unplaced=1","placed=1 oversized=0 unplaced=1",PASS,output/test-log.txt
+T08,"Duplicate ID","error: row 3: duplicate shipment_id X1","error: row 3: duplicate shipment_id X1",PASS,output/test-log.txt
